@@ -20,7 +20,7 @@ The entire engine—from board representation and search algorithms to NNUE infe
 * **Built-in Opening Book & Datagen:** Zobrist-hashed internal opening book supporting transpositions, plus a built-in multithreaded `datagen` command.
 
 ## Open-Source Assets & Training Data
-All source code, network weights (`blueproject.nnue`), and the binary self-play training dataset (`.bin`) are publicly released in this repository and the [Releases](../../releases) page to support open research and reproducibility.
+All source code, network weights (`blueproject.nnue`), and the binary self-play training dataset. 
 
 ## UCI Options
 * `Threads` (default: `2`, min: `1`, max: `256`)
